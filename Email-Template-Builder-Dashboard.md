@@ -19,3 +19,9 @@ To view the Email Template Builder Dashboard:
 
 By default, the Templates (by name) list option is selected. The right pane of the Email Template Builder Dashboard displays a grid containing all system email templates. There's also a button for adding templates and snippets.
  
+## Columns in the Grid
+* **Email Type** - The system email type. Click the name to view the system's default email template.
+
+* **Override** - Indicates whether the system's default email template has been overridden by a custom email template. Currently, this column will only display, "N/A".
+
+* **Total Templates** - The total number of email templates for the type. Click the number to view the templates associated with the email type.
